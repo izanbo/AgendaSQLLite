@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Agenda Contactes</string>
+    <string name="btn_add">Afegir Contacte</string>
+    <string name="hint_name">Nom</string>
+    <string name="hint_surname">Cognom</string>
+    <string name="hint_address">Adreça</string>
+    <string name="hint_phone">Telèfon</string>
+    <string name="hint_email">Correu electrònic</string>
+    <string name="hint_birthdate">Data de naixement (DD/MM/AAAA)</string>
+    <string name="btn_accept">Acceptar</string>
+    <string name="btn_cancel">Cancel·lar</string>
+    <string name="btn_delete">Esborrar</string>
+    <string name="msg_required">El nom i el telèfon són obligatoris</string>
+    <string name="msg_deleted">Contacte esborrat</string>
+    <string name="msg_saved">Contacte desat</string>
+    <string name="msg_no_app">No hi ha cap aplicació disponible per a aquesta acció</string>
+    <string name="title_new">Nou Contacte</string>
+    <string name="title_edit">Detall / Editar Contacte</string>
+    <string name="menu_settings">Configuració</string>
+</resources>
